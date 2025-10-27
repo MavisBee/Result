@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Result Dashboard</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div class="logo">
+        <div class="icon-wrapper">
+          <span class="material-icons">account_circle</span>
+        </div>
+        <span>Account</span>
+      </div>
+      <nav class="nav-menu">
+        <ul>
+          <li>
+            <a href="#">
+              <span class="material-icons">dashboard</span>
+              Dashboard
+            </a>
+          </li>
+          <li>
+            <a href="#" class="active">
+              <span class="material-icons">receipt</span>
+              Invoices
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <span class="material-icons">settings</span>
+              Settings
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <header class="header">
+        <h1>Welcome back, Mavis</h1>
+        <div class="notifications">
+          <span class="material-icons">notifications</span>
+        </div>
+      </header>
+
+      <!-- Performance Cards -->
+      <section class="performance-summary">
+        <div class="card pass-fail-breakdown">
+          <h3>Pass/Fail Breakdown</h3>
+          <p class="passed">
+            Passed <strong style="float: right">14 courses</strong>
+          </p>
+          <p class="failed">
+            Failed <strong style="float: right">1 courses</strong>
+          </p>
+        </div>
+        <div class="card gpa-card">
+          <h3>Overall GPA</h3>
+          <div class="value">3.50</div>
+        </div>
+        <div class="card gpa-card">
+          <h3>Overall GPA</h3>
+          <div class="value">3.50</div>
+        </div>
+      </section>
+
+      <!-- Courses Table -->
+      <section class="registered-courses">
+        <h3>Registered Courses and Results</h3>
+        <!-- Added a wrapper for horizontal scrolling on mobile -->
+        <div class="table-container">
+          <table class="courses-table">
+            <thead>
+              <tr>
+                <th>Course Code</th>
+                <th>Course Title</th>
+                <th>Course Unit</th>
+                <th>Ass Score</th>
+                <th>Exam Score</th>
+                <th>Total</th>
+                <th>Grade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>COS 101</td>
+                <td>Computer Science</td>
+                <td>2</td>
+                <td>36</td>
+                <td>3</td>
+                <td>68</td>
+                <td>A</td>
+              </tr>
+              <tr>
+                <td>COS 102</td>
+                <td>Data Science</td>
+                <td>3</td>
+                <td>48</td>
+                <td>4</td>
+                <td>72</td>
+                <td>B</td>
+              </tr>
+              <tr>
+                <td>COS 201</td>
+                <td>Artificial Intelligence</td>
+                <td>4</td>
+                <td>64</td>
+                <td>5</td>
+                <td>85</td>
+                <td>C</td>
+              </tr>
+              <tr>
+                <td>COS 202</td>
+                <td>Cybersecurity</td>
+                <td>5</td>
+                <td>72</td>
+                <td>6</td>
+                <td>90</td>
+                <td>D</td>
+              </tr>
+              <tr>
+                <td>COS 301</td>
+                <td>Software Engineering</td>
+                <td>6</td>
+                <td>84</td>
+                <td>7</td>
+                <td>76</td>
+                <td>E</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
